@@ -81,9 +81,6 @@ We are committed to providing a friendly, safe and welcoming environment for
 all, regardless of gender, sexual orientation, disability, ethnicity, religion,
 or similar personal characteristic.
 
-On IRC, please avoid using overtly sexual nicknames or other nicknames that
-might detract from a friendly, safe and welcoming environment for all.
-
 Please be kind and courteous. There's no need to be mean or rude.
 Respect that people have differences of opinion and that every design or
 implementation choice carries a trade-off and numerous costs. There is seldom
@@ -111,12 +108,17 @@ making this community a safe place for you and we've got your back.
 Likewise any spamming, trolling, flaming, baiting or other attention-stealing
 behavior is not welcome.
 
+# Strict No LLM / No AI Policy
+
+No LLMs for issues.
+
+No LLMs for patches / pull requests.
+
+No LLMs for comments on the bug tracker, including translation.
+
+English is encouraged, but not required. You are welcome to post in your native language and rely on others to have their own translation tools of choice to interpret your words.
 
 # Communication
-
-There is an IRC channel on irc.freenode.net, channel `#gulpjs`. You're
-welcome to drop in and ask questions, discuss bugs and such. The channel is
-not currently logged.
 
 GitHub issues are the primary way for communicating about specific proposed
 changes to this project.
